@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Janaala</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+  </head>
+
+  <body class="bg-white font-sans">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full shadow-gray-400 bg-blue-100">
+      <div
+        class="container mx-auto px-8 py-7 flex justify-between items-center"
+      >
+        <!-- Logo + Brand -->
+        <div>
+          <div
+            class="flex items-center space-x-2 text-[20px] font-bold text-lg"
+          >
+            English
+            <img src="./assets/logo.png" alt="Logo" class="h-6 w-6" />
+            জানলা
+          </div>
+        </div>
+
+        <!-- Nav buttons -->
+        <div class="flex space-x-3">
+          <button
+            class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold border-2 border-gray-400 hover:bg-blue-200 transition duration-300"
+          >
+            <img src="./assets/fa-circle-question.png" alt="" />
+            FAQ
+          </button>
+          <button
+            class="flex items-center gap-2 px-4 py-2.5  rounded-lg text-sm font-semibold border-2 border-gray-400 hover:bg-blue-200 transition duration-300"
+          >
+            <img src="./assets/fa-book-open.png" alt="" />
+            Learn
+          </button>
+          <button
+            class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold border-2 border-gray-400 hover:bg-blue-200 transition duration-300"
+          >
+            <img src="./assets/fa-arrow-right-from-bracket.png" alt="" />
+            Logout
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section
+      class="container mx-auto px-8 pt-32 flex flex-col md:flex-row items-center gap-10"
+    >
+      <!-- Left Content -->
+      <div class="flex-1">
+        <h1 class="text-3xl md:text-4xl font-bold mb-4">
+          <span class="text-blue-600">English</span> is Easy!!
+        </h1>
+        <p
+          class="max-w-[460px] text-gray-700 mb-6 leading-relaxed text-justify"
+        >
+          আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+          আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+          অন্য একটি Level এ।
+        </p>
+
+        <!-- Form -->
+        <form class="space-y-3 max-w-sm">
+          <input
+            type="text"
+            placeholder="Enter Your Name"
+            class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-300"
+          />
+          <input
+            type="password"
+            placeholder="Enter Your Password"
+            class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-300"
+          />
+          <button
+            type="submit"
+            class="px-4 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700"
+          >
+            Get Started
+          </button>
+        </form>
+      </div>
+
+      <!-- Right Image -->
+      <div class="flex-1 flex justify-center">
+        <div>
+          <img src="./assets/hero-student.png" alt="Profile" />
+        </div>
+      </div>
+    </section>
+
+    <!-- learning section -->
+    <section class="container mx-auto px-8 mt-20">
+      <!-- Title -->
+      <div class="text-center mt-8">
+        <h1 class="text-3xl font-bold">
+          <span class="text-blue-500">Let's</span> Learn Vocabularies
+        </h1>
+      </div>
+
+      <!-- Lesson Buttons -->
+      <div class="flex flex-wrap justify-center mt-6 gap-4 px-8">
+        <button
+          id="btn-1"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -1
+        </button>
+        <button
+          id="btn-2"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -2
+        </button>
+        <button
+          id="btn-3"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -3
+        </button>
+        <button
+          id="btn-4"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -4
+        </button>
+        <button
+          id="btn-5"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -5
+        </button>
+        <button
+          id="btn-6"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -6
+        </button>
+        <button
+          id="btn-7"
+          class="btn cursor-pointer bg-white border border-blue-500 text-blue-600 px-4 py-2 rounded hover:bg-blue-100 transition"
+        >
+          📘 Lesson -7
+        </button>
+      </div>
+
+      <!-- Message Box -->
+      <div
+        class="w-full my-10 mx-4 md:mx-auto bg-gray-100 rounded-lg shadow p-10 text-center msg-box block"
+      >
+        <p class="text-sm text-gray-500 mb-2">
+          আপনি এখনও কোন Lesson Select করেন নি
+        </p>
+        <p class="text-xl font-semibold">একটি Lesson Select করুন।</p>
+      </div>
+
+      <div
+        id="no-lesson"
+        class="w-full my-10 mx-4 md:mx-auto bg-gray-100 rounded-lg shadow p-10 text-center msg-box hidden"
+      >
+        <img src="./assets/alert-error.png" alt="" class="mx-auto" />
+        <p class="text-sm text-gray-500 mb-2">
+          এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।
+        </p>
+        <p class="text-xl font-semibold">নেক্সট Lesson এ যান</p>
+      </div>
+
+      <div
+        id="leason3"
+        class="container mx-auto mt-8 px-4 py-10 bg-gray-200 msg-box hidden"
+      >
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div id="card1" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Eager</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">"আগ্রাহী / ইগার"</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                <span>ℹ️</span>
+              </button>
+              <button id="sound1" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                <span>🔊</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="card2" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Hesitate</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">"দ্বিধা করা / হেজিটেট"</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                ℹ️
+              </button>
+              <button id="sound2" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                🔊
+              </button>
+            </div>
+          </div>
+
+          <div id="card3" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Linger</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">
+              "থেমে থাকা / বিলম্ব করা / লিঙ্গার"
+            </p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                ℹ️
+              </button>
+              <button id="sound3" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                🔊
+              </button>
+            </div>
+          </div>
+
+          <div id="card4" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Nourish</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">"পুষ্টি যোগানো / নারিশ"</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                ℹ️
+              </button>
+              <button id="sound4" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                🔊
+              </button>
+            </div>
+          </div>
+
+          <div id="card5" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Reluctant</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">"অনিচ্ছুক / রিলাকট্যান্ট"</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                ℹ️
+              </button>
+              <button id="sound5" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                🔊
+              </button>
+            </div>
+          </div>
+
+          <div id="card6" class="bg-white rounded-lg shadow p-6 text-center">
+            <h2 class="text-xl font-semibold">Vague</h2>
+            <p class="text-sm text-gray-500 mb-2">Meaning /Pronunciation</p>
+            <p class="text-lg text-black mb-4">"অস্পষ্ট / ভেইগ"</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                ℹ️
+              </button>
+              <button id="sound6" class="bg-blue-100 p-2 rounded-full hover:bg-blue-200">
+                🔊
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container w-full mx-auto mt-20 mb-30 px-8 py-12">
+      <h2 class="text-3xl font-bold text-center">
+        <span class="text-sky-500">Frequently</span> Asked Questions
+      </h2>
+
+      <div class="mt-10 space-y-4">
+        <!-- Question 1 -->
+        <div class="bg-gray-50 p-4 rounded shadow">
+          <button
+            class="w-full flex justify-between items-center text-left font-medium text-gray-900"
+          >
+            <span>1. How can I start learning English on this website?</span>
+            <span>-</span>
+          </button>
+          <div class="mt-2 text-sm text-gray-600">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="bg-gray-100 p-4 rounded shadow">
+          <button
+            class="w-full flex justify-between items-center text-left font-medium text-gray-900"
+          >
+            <span>2. Is this website free to use?</span>
+            <span>+</span>
+          </button>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="bg-gray-100 p-4 rounded shadow">
+          <button
+            class="w-full flex justify-between items-center text-left font-medium text-gray-900"
+          >
+            <span>3. Do I need to create an account?</span>
+            <span>+</span>
+          </button>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="bg-gray-100 p-4 rounded shadow">
+          <button
+            class="w-full flex justify-between items-center text-left font-medium text-gray-900"
+          >
+            <span>4. How can I build my English vocabulary?</span>
+            <span>+</span>
+          </button>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="bg-gray-100 p-4 rounded shadow">
+          <button
+            class="w-full flex justify-between items-center text-left font-medium text-gray-900"
+          >
+            <span>5. Do you offer certificates for completed courses?</span>
+            <span>+</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer section -->
+    <footer
+      class="container flex items-center justify-between mx-auto border-gray-200 h-50 px-2 sm:px-4 lg:px-8 py-6 sm:py-12 border-t-2"
+    >
+      <div>
+        <div class="flex items-center space-x-2 text-[24px] font-bold text-lg">
+          English
+          <img src="./assets/logo.png" alt="Logo" class="h-8 w-8" />
+          জানলা
+        </div>
+        <p class="text-[18px] my-2">ইংরেজি শিখুন সহজে</p>
+        <p class="text-[18px]">Providing ED-Tech Applications since 2025</p>
+      </div>
+      <div class="text-center">
+        <h1 class="text-[18px] mb-5">Follow Us</h1>
+        <div class="flex gap-4">
+          <img src="./assets/fb-thumb.png" alt="" />
+          <img src="./assets/instagram-thumb.png" alt="" />
+          <img src="./assets/github-thumb.png" alt="" />
+          <img src="./assets/youtube-thumb.png" alt="" />
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
